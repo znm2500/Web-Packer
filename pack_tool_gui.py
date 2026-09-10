@@ -322,20 +322,28 @@ PATCH_SCRIPT = r"""
 """.strip()
 
 PATCH_F4_SCRIPT = r"""
-<!-- Scratch F4 全屏补丁 (仅注入 EXE) -->
+<!-- F4 全屏补丁 (仅注入 EXE, Scratch/C2/C3 通用) -->
 <script>
 (function () {
-  document.addEventListener('keydown', function (e) {
-    if (e.key !== 'F4') return;
-    e.preventDefault();
+  function toggleFullscreen() {
     if (!document.fullscreenElement) {
       var el = document.documentElement;
       var req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen || el.mozRequestFullScreen;
-      if (req) req.call(el).catch(function (err) { console.error('无法进入全屏:', err && err.message ? err.message : err); });
+      if (req) {
+        try {
+          var p = req.call(el);
+          if (p && p.catch) p.catch(function (err) { console.error('无法进入全屏:', err && err.message ? err.message : err); });
+        } catch (err) { console.error('无法进入全屏:', err); }
+      }
     } else {
       var exit = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen || document.mozCancelFullScreen;
       if (exit) exit.call(document);
     }
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'F4') return;
+    e.preventDefault();
+    toggleFullscreen();
   });
 })();
 </script>
@@ -446,22 +454,22 @@ def inject_scratch_patch_if_needed(
 
 
 def inject_exe_f4_patch_if_needed(www_dir: Path, log_fn) -> Tuple[bool, str]:
-    """仅为 EXE 的 Scratch 页面注入 F4 全屏功能。"""
-    is_scratch, reason = is_scratch_project(www_dir)
-    if not is_scratch:
-        return True, "非 Scratch 项目，跳过 EXE F4 全屏注入"
+    """为 EXE 页面注入 F4 全屏功能 (Scratch / Construct 2 / 3 及普通页面通用)。"""
     index_path = www_dir / 'index.html'
     if not index_path.exists():
-        return False, "检测为 Scratch 项目但未找到 index.html"
+        return False, "未找到 index.html，无法注入 EXE F4 全屏功能"
+    is_scratch, reason = is_scratch_project(www_dir)
+    kind = f"Scratch ({reason})" if is_scratch else "非 Scratch 页面 (C2/C3 等)"
     try:
         html = index_path.read_text(encoding='utf-8', errors='ignore')
-        if 'Scratch F4 全屏补丁' in html:
+        # 兼容旧标记 'Scratch F4 全屏补丁' 与新标记 'F4 全屏补丁'
+        if 'F4 全屏补丁' in html:
             return True, "EXE F4 全屏补丁已存在，跳过注入"
         idx = _find_tag_safe(html, '</body>')
         block = f'\n{PATCH_F4_SCRIPT}\n'
         html = html[:idx] + block + html[idx:] if idx >= 0 else html + block
         index_path.write_text(html, encoding='utf-8')
-        log_fn(f"EXE Scratch F4 全屏注入 → {reason}", 'info')
+        log_fn(f"EXE F4 全屏注入 → {kind}", 'info')
         return True, "已注入 EXE F4 全屏功能"
     except Exception as e:
         return False, f"EXE F4 全屏补丁失败: {e}"
@@ -1004,18 +1012,47 @@ def patch_touch_emulator_script(www_dir: Path, log_fn) -> Tuple[bool, str]:
     return patch_script_at_body_end(www_dir, TOUCH_EMULATOR_JS, 'touch-emulator.js')
 
 
-def _sanitize_android_package(app_id: str) -> str:
-    parts = []
-    for raw in (app_id or '').strip().split('.'):
-        part = ''.join(ch if (ch.isalnum() or ch == '_') else '_' for ch in raw)
-        if not part:
-            continue
-        if part[0].isdigit():
-            part = '_' + part
-        parts.append(part)
+_JAVA_KEYWORDS = {
+    'abstract', 'assert', 'boolean', 'break', 'byte', 'case', 'catch', 'char',
+    'class', 'const', 'continue', 'default', 'do', 'double', 'else', 'enum',
+    'extends', 'final', 'finally', 'float', 'for', 'goto', 'if', 'implements',
+    'import', 'instanceof', 'int', 'interface', 'long', 'native', 'new',
+    'package', 'private', 'protected', 'public', 'return', 'short', 'static',
+    'strictfp', 'super', 'switch', 'synchronized', 'this', 'throw', 'throws',
+    'transient', 'try', 'void', 'volatile', 'while', 'true', 'false', 'null',
+}
+
+
+def validate_android_package(app_id: str):
+    """校验 Android 包名。合法返回 None；不合法返回中文错误说明。"""
+    app_id = (app_id or '').strip()
+    if not app_id:
+        return "包名不能为空 (例如 com.example.myapp)"
+    parts = app_id.split('.')
     if len(parts) < 2:
-        parts = ['com', 'example', 'myapp']
-    return '.'.join(parts)
+        return "包名至少要用点分成两段以上 (例如 com.example.myapp)"
+    for idx, part in enumerate(parts, 1):
+        if not part:
+            return f"第 {idx} 段为空：包名不能有连续的点、也不能以点开头或结尾"
+        if not all(ch.isascii() and (ch.isalnum() or ch == '_') for ch in part):
+            return f"第 {idx} 段 \"{part}\" 含非法字符：只能使用英文字母、数字和下划线"
+        if not (part[0].isascii() and part[0].isalpha()):
+            return f"第 {idx} 段 \"{part}\" 不是以英文字母开头：Android 包名每段必须以字母开头\n(例如把 com.37hou 改成 com.hou37 或 com.a37hou)"
+        if part.lower() in _JAVA_KEYWORDS:
+            return f"第 {idx} 段 \"{part}\" 是 Java 保留字，不能用作包名"
+    return None
+
+
+def validate_app_name(app_name: str):
+    """校验应用名。合法返回 None；不合法返回中文错误说明。"""
+    app_name = (app_name or '').strip()
+    if not app_name:
+        return "应用名不能为空"
+    bad = sorted({c for c in app_name if c in r'\/:*?"<>|' or ord(c) < 32})
+    if bad:
+        shown = ''.join(bad)
+        return f"应用名含非法字符: {shown}\n不能包含 \\ / : * ? \" < > | 及控制字符"
+    return None
 
 
 def _axml_decode_length(data: bytes, pos: int, utf8: bool) -> Tuple[int, int]:
@@ -1273,7 +1310,10 @@ def _pick_icon_for_apk(icons_dir: Path, desired: int) -> Optional[Path]:
 
 
 def repack_template_apk(template_apk: Path, out_apk: Path, prepared_www: Path, params: dict, replace_icon: bool, log_fn) -> Tuple[bool, str]:
-    app_id = _sanitize_android_package(params.get('app_id') or 'com.example.myapp')
+    app_id = (params.get('app_id') or '').strip()
+    pkg_error = validate_android_package(app_id)
+    if pkg_error:
+        return False, f"包名不合法，已停止打包: {pkg_error}"
     app_name = (params.get('app_name') or 'MyApp').strip() or 'MyApp'
     version = (params.get('app_version') or APK_VERSION_PLACEHOLDER).strip() or APK_VERSION_PLACEHOLDER
     added = 0
@@ -2483,6 +2523,10 @@ class MainWindow(QMainWindow):
         if not app_name:
             QMessageBox.warning(self, "缺少应用名", "请输入应用名称")
             return
+        name_error = validate_app_name(app_name)
+        if name_error:
+            QMessageBox.warning(self, "应用名不合法", f"应用名不合法，无法开始打包：\n\n{name_error}")
+            return
 
         # ---- 输出格式校验 ----
         formats_list = []
@@ -2491,6 +2535,15 @@ class MainWindow(QMainWindow):
         if not formats_list:
             QMessageBox.warning(self, "未选格式", "请至少选择一种输出格式 (EXE / APK)")
             return
+
+        # ---- 包名校验 (勾选 APK 时) ----
+        if 'apk' in formats_list:
+            pkg_error = validate_android_package(self.edit_appid.text())
+            if pkg_error:
+                QMessageBox.warning(
+                    self, "包名不合法",
+                    f"应用包名不合法，无法开始打包：\n\n{pkg_error}")
+                return
 
         params = {
             'source_path': str(src_path),

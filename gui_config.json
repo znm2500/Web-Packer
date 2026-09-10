@@ -3,10 +3,10 @@
 	"app_name": "Dreamland",
 	"app_version": "1.0.0.0",
 	"window_size": [
-		2560,
-		1494
+		1924,
+		1061
 	],
-	"app_id": "com.Dreamland.MobileByznm",
+	"app_id": "com.Dreamland._   MobileByznm",
 	"apk_inject_keyboard": true,
 	"apk_inject_touch_emulator": false,
 	"inject_f2_restart": true

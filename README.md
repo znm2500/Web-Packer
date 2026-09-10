@@ -69,6 +69,7 @@ Web Packer 的核心目标，是让 Web 项目可以直接输出两种可交付�
 - 注入 Cordova 桥接脚本，修正 exportType 为 cordova
 - 补齐图标引用，修复 Construct 3 资源路径问题
 - 提供 F2 重载页面功能，便于调试和重启游戏
+- EXE 产物注入 F4 全屏切换（Scratch / Construct 2 / 3 通用）
 
 ### 4. 图标自动生成
 
