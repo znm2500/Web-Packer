@@ -26,6 +26,20 @@ import ctypes.wintypes as wintypes
 from pathlib import Path
 from datetime import datetime
 from typing import List, Tuple, Optional
+
+# ---------------------------------------------------------------
+# stdout/stderr 编码兜底
+# Windows 上（含 MCP 客户端拉起的子进程）控制台编码常为 GBK(cp936)，
+# 而本模块有多处 emoji 日志（如 "✅"、"⚠️"、"ℹ️"）。GBK 编不了这些字符，
+# print 会抛 UnicodeEncodeError 并中断整条打包流水线。
+# 这里只放宽错误处理策略（不强行改编码，避免 GBK 控制台下中文变乱码），
+# 使任何环境下 print 都不会崩。
+try:
+    sys.stdout.reconfigure(errors='replace')
+    sys.stderr.reconfigure(errors='replace')
+except (AttributeError, ValueError, OSError):
+    pass
+
 from PyQt5.QtWidgets import (
         QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
         QLabel, QLineEdit, QPushButton, QFileDialog, QComboBox, QCheckBox,

@@ -29,6 +29,17 @@ if str(BASE_DIR) not in sys.path:
 # 复用 GUI 的核心打包函数与常量 (导入无副作用, 不会启动界面)
 import pack_tool_gui as core  # noqa: E402
 
+# ---------------------------------------------------------------
+# stdout/stderr 编码强制为 UTF-8
+# MCP 客户端以 stdio 拉起本进程时，Windows 下 sys.stdout 默认是 GBK(cp936)。
+# 核心流水线里存在 emoji 日志（"✅" 等），GBK 编码不了 → 抛 UnicodeEncodeError
+# 会整条打包中断。同时 MCP stdio 协议本就要求 UTF-8，这里统一改掉。
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8', errors='replace')
+    except (AttributeError, ValueError, OSError):
+        pass
+
 try:  # mcp 1.x
     from mcp.server.fastmcp import FastMCP
 except ImportError:  # mcp 2.x: FastMCP 更名为 MCPServer
