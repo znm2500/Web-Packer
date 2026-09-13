@@ -46,7 +46,7 @@ Web Packer 的核心目标，是让 Web 项目可以直接输出两种可交付�
 
 #### Android APK
 
-- 使用 APK 模板写入 assets/www
+- 按项目类型自动选择 APK 模板（C3 → template.c3.APK，其余引擎 → template.web.APK），写入 assets/www
 - 自动替换 AndroidManifest 中的包名、应用名和版本号
 - 根据配置替换 APK 图标资源
 - 使用内置 JRE 与 apksigner.jar 完成签名
@@ -92,7 +92,8 @@ Web-Packer/
 ├── pack_tool_gui.py          # 主程序入口
 ├── main.spec                 # PyInstaller 打包配置
 ├── controls.js               # 触屏控制脚本
-├── template.APK              # APK 模板
+├── template.c3.APK           # APK 模板（Construct 3，Cordova 壳）
+├── template.web.APK          # APK 模板（通用 WebView 壳，覆盖 Scratch/C2/其它引擎）
 ├── gui_config.json           # 开发环境配置
 ├── README.md                 # 项目说明
 ├── 打包器/                   # Windows EXE 模板目录
@@ -266,7 +267,8 @@ pyinstaller main.spec --clean
 dist/Web资源打包工具/
 ├── Web资源打包工具.exe
 ├── 打包器/
-├── template.APK
+├── template.c3.APK
+├── template.web.APK
 ├── controls.js
 ├── tools/
 └── ...

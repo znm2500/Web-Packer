@@ -242,7 +242,7 @@ def _do_pack(
                 results['exe'] = {'error': msg}
 
         # ==========================================================
-        # 【APK 分支】template.APK → assets/www → manifest patch → 签名
+        # 【APK 分支】按项目类型选模板 → assets/www → manifest patch → 签名
         # ==========================================================
         if 'apk' in formats:
             apk_params = {

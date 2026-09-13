@@ -8,7 +8,8 @@ Web资源打包工具 (EXE + APK 双格式)
   3. 图标策略: 用户图标→Pillow缩放 或 直接使用 打包器\www\icons\ 默认图标
   4. 若是 Scratch 项目: 自动注入CSS隐藏控制栏+JS绑定F4(全屏)/F2(绿旗)
   5. EXE分支: ctypes + Win32 API 修改 game.exe 内嵌图标 + 更新 package.json + 重命名 AppName.exe → 7z
-  6. APK分支: template.APK 写入 assets/www + manifest 包名/版本/名称 patch + 签名 → APK
+  6. APK分支: 按项目类型自动选择模板 (C3→template.c3.APK / 其余→template.web.APK)
+     写入 assets/www + manifest 包名/版本/名称 patch + 签名 → APK
 """
 import re
 import sys
@@ -92,8 +93,14 @@ except ImportError:
 BASE_DIR = _resolve_base_dir()
 CONFIG_DIR = _resolve_config_dir()
 PACKAGER_TEMPLATE = BASE_DIR / "打包器"
-APK_TEMPLATE = BASE_DIR / "template.APK"
-APK_TEMPLATE_C2 = BASE_DIR / "template.c2.APK"
+APK_TEMPLATE_C3 = BASE_DIR / "template.c3.APK"
+APK_TEMPLATE_WEB = BASE_DIR / "template.web.APK"
+# 旧模板文件名，保留兼容（找不到新名时回退）
+APK_TEMPLATE_C3_LEGACY = BASE_DIR / "template.APK"
+APK_TEMPLATE_WEB_LEGACY = BASE_DIR / "app-release.apk"
+APK_TEMPLATE = APK_TEMPLATE_C3  # 别名：默认 Cordova 壳
+# APK 模板 assets/www 中的占位提示文件（载入时跳过，不打进游戏包）
+APK_WWW_PLACEHOLDERS = {'1.txt', '删掉我.txt', '把游戏文件放到这里.txt'}
 CONTROLS_JS = BASE_DIR / "controls.js"
 TOUCH_EMULATOR_JS = BASE_DIR / "touch-emulator.js"
 TOOLS_DIR = BASE_DIR / "tools"
@@ -179,9 +186,18 @@ def seed_apk_template_www(www_dir: Path, template_apk: Path) -> Tuple[bool, str]
             root = www_dir.resolve()
             for info in z.infolist():
                 name = info.filename
+                # ZIP 条目未设置 UTF-8 标记时 Python 按 cp437 解码，尝试还原真实 UTF-8 文件名
+                if not info.flag_bits & 0x800:
+                    try:
+                        name = name.encode('cp437').decode('utf-8')
+                    except (UnicodeEncodeError, UnicodeDecodeError):
+                        pass
                 if not name.startswith(prefix) or name == prefix:
                     continue
-                rel = name[len(prefix):].replace('/', os.sep)
+                rel_posix = name[len(prefix):]
+                if rel_posix in APK_WWW_PLACEHOLDERS:
+                    continue
+                rel = rel_posix.replace('/', os.sep)
                 target = (www_dir / rel).resolve()
                 if target != root and root not in target.parents:
                     return False, f"APK 模板资源路径非法: {name}"
@@ -535,16 +551,35 @@ def is_construct3_project(www_dir: Path) -> Tuple[bool, str]:
     return False, "未检测到 Construct 3 导出特征"
 
 
+def _first_existing(*paths: Path) -> Path:
+    """返回第一个存在的路径；都不存在时返回第一个（由调用方处理缺失）。"""
+    for p in paths:
+        if p.exists():
+            return p
+    return paths[0]
+
+
 def select_apk_template(www_dir: Path) -> Tuple[Path, str]:
-    """C3 使用 Cordova 壳；C2/Scratch 使用兼容旧壳。"""
+    """按项目类型选择 APK 模板。
+
+    C3   → template.c3.APK  (Cordova 壳，含 cordova.js 等插件)
+    其他 → template.web.APK (Android Studio WebView 壳，覆盖 Scratch/C2/其它引擎)
+    各级均有旧文件名回退与最终 Cordova 兜底。
+    """
     is_c3, reason = is_construct3_project(www_dir)
     if is_c3:
-        return APK_TEMPLATE, f"检测为 Construct 3 → 使用 Cordova 模板: {APK_TEMPLATE.name} ({reason})"
-    if APK_TEMPLATE_C2.exists():
-        return APK_TEMPLATE_C2, f"非 Construct 3 项目 → 使用 C2/Scratch 兼容模板: {APK_TEMPLATE_C2.name}"
-    return APK_TEMPLATE, (
-        f"未找到 C2/Scratch 兼容模板 {APK_TEMPLATE_C2.name}，"
-        f"回退使用 Cordova 模板: {APK_TEMPLATE.name}"
+        tpl = _first_existing(APK_TEMPLATE_C3, APK_TEMPLATE_C3_LEGACY)
+        return tpl, f"检测为 Construct 3 → 使用 C3 Cordova 模板: {tpl.name} ({reason})"
+
+    # 非 C3 项目（Scratch / C2 / 其它 Web 引擎）统一使用 WebView 壳
+    tpl = _first_existing(APK_TEMPLATE_WEB, APK_TEMPLATE_WEB_LEGACY)
+    if tpl.exists():
+        return tpl, f"非 Construct 3 项目 → 使用通用 WebView 模板: {tpl.name}"
+
+    fallback = _first_existing(APK_TEMPLATE_C3, APK_TEMPLATE_C3_LEGACY)
+    return fallback, (
+        f"未找到通用 WebView 模板 {APK_TEMPLATE_WEB.name}，"
+        f"回退使用 C3 Cordova 模板: {fallback.name}"
     )
 
 
@@ -971,7 +1006,7 @@ def make_7z(source_dir: Path, output_7z: Path, log_fn) -> Tuple[bool, str]:
 
 
 # =========================================================
-# APK 直接导出: template.APK + assets/www + manifest patch + pyapksigner
+# APK 直接导出: 项目类型对应模板 + assets/www + manifest patch + pyapksigner
 # =========================================================
 APK_PACKAGE_PLACEHOLDER = 'Scratch.YourPort.GameByGamePortCreatorMobileByYou'
 APK_NAME_PLACEHOLDER = 'YourGameName'
@@ -1004,8 +1039,10 @@ def patch_script_at_body_end(www_dir: Path, source_script: Path, script_name: st
         if f'src="{script_name}"' in html or f"src='{script_name}'" in html:
             return True, f"{script_name} 已存在并已引用，跳过 script patch"
         script_tag = f'<script defer src="{script_name}"></script>'
-        lower = html.lower()
-        idx = lower.find('</body>')
+        # 必须用 _find_tag_safe：朴素 find('</body>') 会命中 JS 字符串里的假 '</body>'
+        # （PenguinMod/TurboWarp 导出内联代码中存在 "</body>" 字符串），
+        # 注入会把字符串截断造成 SyntaxError，整个页面脚本死亡 → 加载进度条卡死
+        idx = _find_tag_safe(html, '</body>')
         if idx >= 0:
             html = html[:idx] + script_tag + html[idx:]
         else:
@@ -1957,11 +1994,12 @@ class PackWorker(QThread):
                     results['exe'] = {'error': msg}
 
             # ==========================================================
-            # APK 格式 (template.APK → assets/www → manifest patch → 签名)
+            # APK 格式 (项目类型对应模板 → assets/www → manifest patch → 签名)
             # ==========================================================
             if 'apk' in formats_list:
+                _tpl_now, _ = select_apk_template(prepared_www)
                 self._set_progress(50 if 'exe' not in formats_list else 70,
-                                   f"[{2 if 'exe' in formats_list else 1}/2 APK] 正在写入 template.APK 并签名 ...")
+                                   f"[{2 if 'exe' in formats_list else 1}/2 APK] 正在写入 {_tpl_now.name} 并签名 ...")
                 apk_params = {
                     'app_name': app_name,
                     'app_id': (params.get('app_id') or 'com.example.myapp').strip(),
@@ -2503,7 +2541,7 @@ class MainWindow(QMainWindow):
             f"<p>基于 打包器\\ 模板目录进行加工，支持两种目标产物:</p>"
             f"<ul>"
             f"<li>🪟 <b>Windows EXE</b>: 真实后端实现 (模板拷贝→资源→Scratch补丁→图标→改exe资源→重命名→7z)</li>"
-            f"<li>🤖 <b>Android APK</b>: 基于 template.APK 直接写入 assets/www，patch manifest 包名/版本/名称，并使用 JDK 调试证书签名输出 .apk</li>"
+            f"<li>🤖 <b>Android APK</b>: 按项目类型自动选择模板 (C3→template.c3.APK / 其余→template.web.APK)，直接写入 assets/www，patch manifest 包名/版本/名称，并使用 JDK 调试证书签名输出 .apk</li>"
             f"</ul>"
             f"<hr/>"
             f"<b>打包流水线 (两种格式共享 ①~④ 公共准备阶段):</b>"
@@ -2511,7 +2549,7 @@ class MainWindow(QMainWindow):
             f"<li>创建 输出目录/AppName_build/ 工作区</li>"
             f"<li>【公共准备】①拷贝模板+资源 到 www/ ②确保 index.html ③按需注入 F2 重启补丁 ④<b>Scratch 自动补丁</b> (隐藏控制栏 + F2绿旗) ⑤图标 (模板默认 / 用户自定义缩放)</li>"
             f"<li>【EXE 分支】拷贝 prepared 模板 → 更新 package.json → Win32 API 注入图标到 exe → 重命名 <AppName>.exe → 7z 压缩输出 <b>AppName.7z</b></li>"
-            f"<li>【APK 分支】复制 template.APK → 清旧签名 → 写入 assets/www → patch manifest → 按需替换图标 → pyapksigner 签名 → 输出 <b>AppName.apk</b></li>"
+            f"<li>【APK 分支】自动选择 APK 模板 (C3→Cordova壳 / 其余→WebView壳) → 清旧签名 → 写入 assets/www → patch manifest → 按需替换图标 → pyapksigner 签名 → 输出 <b>AppName.apk</b></li>"
             f"</ol>"
             f"<p><i>Qt绑定: {QT_VERSION_STR}  ·  Pillow(自定义图标缩放): {'✅' if HAS_PILLOW else '❌(仅模板默认图标可用)'}  ·  py7zr(压缩): {'✅.7z' if HAS_PY7ZR else '❌回退.zip'}</i></p>"
         )
