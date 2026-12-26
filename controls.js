@@ -38,6 +38,8 @@ window.__MC_RES_MAP = {
 "MobileGraphics/spr_button_up/spr_button_up_1.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAdCAYAAABbjRdIAAAA8ElEQVRIx92WPRaDIBCEh7ycIjY5GZ7DFClSxHPIyWzwGqbJ+kD52QW1cCoU3nwOCAtwVSnuwK7r5lhf3/csn+ygFEQKjXZKIFzo5qVu9dw8mlLOIjtZmMF4/t7DXqAYcGlwQe/vCAD4vJ5i4E3ypQRat7lS3FQxc05CSqd0q2cASMFyKXJAO1kA/2msAXHGkL9ozdwE3B/EFRsWMpcC7yWQUqBoGmt1cRjtg6Pk7bPTktEheVQ68jWDUacm80oMkD66alIBgTXbazpDPptKTe2ahC4oWKlDQCl0nSZ5BymF5iBZWAjIUQyUhXHBKYCrH2lpfQl4hvroAAAAAElFTkSuQmCC",
 "MobileGraphics/spr_c_button/spr_c_button_0.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAdCAYAAABbjRdIAAAA8klEQVRIx+2WMRLEIAhF1cmd6L2VJ8it6D1VttJRI/B1LbbYX0UlPCBK9A5USumR1u779ogP00iDrELFxRUICn1NEtETY9zlVDGzyzl3/rvBKZAErA8oiJm7sfVOC7xWopw5l+Zn8khWzOysdQ1YsgtEpO66sWwzFYhmS0RPsCJCS4QEA38z1KGmcAqG6A/7LRgzm8ckFMOZkPODBgJlttIvLVvfdpCdloS0qiL4UEslXekutRHvvGypDSzn7INmcArUZTZm922GI8j8ee50fKsqrzuIZIjs1JmmdxAEuCr1dnUKOkJM2C5QApkwFKwBWn0AjX+RzqIc/0sAAAAASUVORK5CYII=",
 "MobileGraphics/spr_c_button/spr_c_button_1.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAdCAYAAABbjRdIAAABBElEQVRIx+2WMRKDIBREVyenSJqcDM9hCosUeg45mY25hikyOGD4/y/GIpPJVgrMPhf4IPCrqtiBbdsuUt8wDJSPOUiDlELFzhIIC31rdI1bLufLXs6q+THDjz7xT16OAknA9YEFdf2UvN9vVxp4Yr8yQLbmUntOFZOq6yfVzAKGdLVrnLrrttOWU4BoY13jlhoApFQlU6Qp+NNrxqbTVB8FY/SHfRes6yezTGrgVXQ5MfXDKPibyZgtzdbjelwBcnFrhsxRBQB+9BVd1NKUlpwuyRVjpStVnArIrJm0WfaCssnidJ8mjEHZmzoHLIVu06j/IHuhFsSE5YCMJJAJY8EaINYTQsyPw9J/MnUAAAAASUVORK5CYII=",
+"MobileGraphics/spr_change_button/spr_change_button_0.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATgAAAGECAYAAACidzxkAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAsRSURBVHic7dxBbhtXEgbgpijKngEvkBUBBz6DgclZJndITpFlzpCzBHMCrwwk4M5rw2CQSDJ7Vg6S5gwss6v9qut936YBA2L4CoX276dKDQMAAOuyif7A77777qebm5uvzufzcHNzM3h6eno+9fnhw4dvf/zxx7dR76PwF9z333//yzAML6I/F6jv7u7u6x9++OHXqM+7ifqgj8ZxjP5IoBN//PFH6OeFv+A2m/BQCHAVCQ4oS4IDypLggLIkOKAsCQ4oS4ID0nj27Fno50lwQBrm4ACeSIIDypLggLIkOKAsCQ4o6+JtNHef2ziO3wzD8I8GZyGB4/E4PD4+DuM4DpvN5os/D4fDsNvtWpeB6/1ns9n8FrVP7nb66ZvN5ptxHF9c22T07XQ6hf+q/3Ocz+dm/21C/GvOX3LPnz//W7i6+CeqlxRz6B9amv7levGCc4fGHPqHTCQ4QukfMpHgCKV/yESCI5T+IRMJjlD6h0wkOELpHzKR4Ailf2hpuk9OgiOU/qElc3AsSv+QiQRHKP1DJhIcofQPmUhwhNI/ZCLBEUr/kMnFuqSPq0fgGq0T3PF4HLbbrX1yDMPwv/fBtfgeFNG6f06n06yft09u3czBsSj9Q0vm4FiU/iETCY5Q+odMJDhC6R8ykeAIpX/IRIIjlP4hEwmOUPqHTCQ4QukfWjIHx6L0Dy2Zg2NR+odMJDhC6R8ykeAIpX/IRIIjlP4hEwmOUPqHTOyDI9TaE5x9crXYB0eotfePfXLrZg6ORekfWjIHx6L0D5lIcITSP2QiwRFK/5CJBEco/UMmEhyh9A+ZSHCE0j9kIsERSv/Qkjk4FqV/aMkcHIvSP2QiwRFK/5CJBEco/UMmEhyh9A+ZSHCE0j9kUm4f3PF4HB4fH6/e5+U573l/f9+6BZqyTy6XcvvgTqfTxa+K4UuxT66t8nNwa//+wPXKz8Gt/fsDcSQ4oCwJDihLggPKkuCAsiQ4oCwJDijDHBxQljk4oBsSHFCWBAeUJcEBZUlwQFkSHFCWBAeUYQ4OKMscHNANCQ4oS4IDypLggLIkOKAsCQ4oS4IDyjAHB5RlDg7ohgQHlCXBAWVJcEBZEhxQ1u30D8ZxXPVL4nA4DOM4/nkOzy/7PB6Pw8PDQ+s2aOZwOAx3d3dX12+327U+QikXL7g1v9yGYRj2+33rr9C1m5uLfxR0Zb/fX8xi8eWUn4OjLf1DS+Xn4GhL/5CJBEco/UMmEhyh9A+ZSHCE0j9kIsERSv+QiQRHKP1DJhIcofQPLZmDY1H6h5bMwbEo/UMmEhyh9A+ZSHCE0j9kIsERSv+QiQRHKP1DJuX2wdHW2hOcfW61lNsHR1tr7x/73NbNHByL0j+0ZA6ORekfMpHgCKV/yESCI5T+IRMJjlD6h0wkOELpHzKR4Ailf8hEgiOU/qElc3AsSv/Qkjk4FqV/yESCI5T+IRMJjlD6h0wkOELpHzKR4Ailf8jEPjhCtU5w9rnxV/bBEap1/9jn1jdzcCxK/9CSOTgWpX/IRIIjlP4hEwmOUPqHTCQ4QukfMpHgCKV/yESCI5T+IRMJjlD6h5bMwbEo/UNL5uBYlP4hEwmOUPqHTCQ4QukfMpHgCKV/yESCI5T+IRP74JI5Ho/D4+Pj1fvM5j4Ph8OsnWiHw2EYx7HZ97fPjb+yDy6Z0+l08avuL+l8Ps/6+f1+H/RN4POZg0tO/eF65uCSU3+II8Elo/4QR4JLRv0hjgSXjPpDHAkuGfWHOBJcMuoPcSS4ZNQfrmcOLjn1h+uZg0tO/SGOBJeM+kMcCS4Z9Yc4Elwy6g9xJLhk1B/i2AcXbO4+t/v7+9ZHgDLsgwvWep8b9Mwc3MLUD9oxB7cw9YM8JLhg6gd5SHDB1A/ykOCCqR/kIcEFUz/IQ4ILpn6QhwQXTP2gHXNwC1M/aMcc3MLUD/KQ4IKpH+QhwQVTP8hDggumfpCHBBdM/SAP++Am7HODOuyDm7DPDdbLHNwn9H5+WDNzcJ/Q+/mhEgluovfzQyUS3ETv54dKJLiJ3s8PlUhwE72fHyqR4CZ6Pz9UIsFN9H5+WDNzcJ/Q+/lhzczBfULv54dKJLiJ3s8PlUhwE72fHyqR4CZ6Pz9UIsFN9H5+qKTcPjj73OY5Ho/Ddru9un6e856Hw2HY7Xat26CMcvvg7HOb53Q6tf4KXTufz62/wqqVn4Nb+/cHrld+Dm7t3x+II8EBZUlwQFkSHFCWBAeUJcEBZUlwQBnm4ICyzMEB3ZDggLIkOKAsCQ4oS4IDypLggLIkOKAMc3BAWebggG5IcEBZEhxQlgQHlCXBAWVJcEBZEhxQhjk4oCxzcEA3JDigLAkOKEuCA8qS4ICybqd/MI7jql8Sh8NhGMfxz3N87vN4PA4PDw+tj9HM4XAY7u7urq6f57znbrdr3QKlXLzg1vxyG4Zh2O/3s37+5uYi1HZlv99fzBLBWpSfg5ur9/PDmpWfg5ur9/NDJRLcRO/nh0okuInezw+VSHATvZ8fKpHgJno/P1QiwU30fn6oRIKb6P38sGbm4D6h9/PDmpmD+4Tezw+VSHATvZ8fKpHgJno/P1QiwU30fn6oRIKb6P38UEm5fXBz2ScHdZTbBzeXfXKwXubgFqZ+0I45uIWpH+QhwQVTP8hDggumfpCHBBdM/SAPCS6Y+kEeElww9YM8JLhg6gftmINbmPpBO+bgFqZ+kIcEF0z9IA8JLpj6QR4SXDD1gzwkuGDqB3nYBxfMPjnIwz64YPbJQTvm4JJTf7ieObjk1B/iSHDJqD/EkeCSUX+II8Elo/4QR4JLRv0hjgSXjPpDHAkuGfWH65mDS0794Xrm4JJTf4gjwSWj/hBHgktG/SGOBJeM+kMcCS4Z9Yc4F+uSXr9+fdUes4/Ply9fDnd3dy3OUsLcfXJzn7vdrnUJ6NibN2+Gh4eHq/v38fHxb5938YJ79+7drC94Pp9n/Xzv5u6TgzV7//798Pvvv1/989O/oN3BAWnMff+YgwPSin7/SHBAWRIcUIb/FxVIyx0cUJY7OIAnkuCAMtzBAWm5gwPKcgcH8EQSHFCGOzggLXdwQFnR75+LdUkf9ypd682bN8N2u222z8zT03O9z/v7+1kvtKmLF9xmM+8N+v79+1k/D3Atd3BAWe7ggG5IcEBZEhxQhjs4oCx3cEA3JDigLAkOKMMdHFCWOzigGxIcUJYEB5ThDg4oyx0c0A0JDihLggPKcAcHlOUODuiGBAeUJcEBZbiDA8pyBwd0Q4IDypLggDLcwQFluYMDuiHBAWVJcEAZ7uCAstzBAd2Q4ICyJDigDHdwQFnu4IBuSHBAWRIcUIY7OKAsd3BANyQ4oCwJDijDHRxQljs4oBsSHFCWBAeU4Q4OKMsdHNANCQ4oS4IDynAHB5TlDg7ohgQHlCXBAWW4gwPKcgcHdEOCA8qS4IAy3MEBZbmDA7ohwQFlSXBAGe7ggLLcwQHdkOCAsiQ4oAx3cEBZ7uCAbkhwQFkSHFCGOzigLHdwQDckOKAsCQ4owx0cUJY7OKAbEhxQlgQHlOEODijLHRzQjdvpH5zP539vt9t/fvjwYdhut8PnPs/n80+bzearFocBVu/bzWbz9tr3z+3t7du/flh4XHv16tUvwzC8iP5coL7dbvf1zz///GvU5138E3Uud3jAtaZ3aHOFv+Dc4QFZSHBAWRIckMZ0jm0uCQ5Iwx0cwBNJcEBZEhyQhjs4oCx3cABPJMEBZUlwQBru4ICy3MEBPNHFPri55u6T8/T07Pc53ecGwP/xX0mCpoD6IJxIAAAAAElFTkSuQmCC",
+"MobileGraphics/spr_change_button/spr_change_button_1.png": "data:image/png;base64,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",
 "MobileGraphics/spr_controls_config/spr_controls_config_0.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAANCAYAAABfGcvGAAAA2UlEQVRYw+1W0Q7DIAiUpv//y9vLaAgDCoqjLt6bWg5O4tHWNqbj9YHn2xMD6CYAQFYhWXxZNc7Syrm7eXn3It2McldzrqD19CSia+y8lFw7oy/FirPy9dYZvdSo1pGaJN5DSsQLkfa830trLc6TzxIejcvQar06SbdVc2uOF7IiMueCN1fWvCxvSMbloRWmDNVifFnWjEH8CwAB6riLeaLWY5yiHk+82F6ow4uKlc64Z2oeym3kzmsjfzrWeZR/VKu15635ashGPbA5f2FZK0Kz2f1CCiFZ5BscUzf3kIgCqAAAAABJRU5ErkJggg==",
 "MobileGraphics/spr_controls_config/spr_controls_config_1.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAANCAYAAABfGcvGAAAA+klEQVRYw+1Y0Q7DIAgcy/7/l93LWMyF49CkkjS9l7aAoIDAZq8GjDGGmZm/I995KJvRGA/1R7rUfpmt22B2AjpEfSt6pj9aE/HVmivxOWmMoXroLFhzFq9mtArKbTEAK/KZk3ZuS0W+Ay210es8ZniU8VkPyfpFxJ9l0J501J37CGY8e+J75ZvRVvfWhbYewsoQczDLeEZnunxNJsd60wkcDUh2UFVe/KnGZKSrMTjT0X1bjmG+HQzKKdVGjvZWdHUE5H3a4Az7QdF2UGnwal0HWgPiDlAlaQfRr/1uZ5f2fdogjp3ReIsOzP5m+R8k6QFRD3nG3gclfAE/B59TLwLg9gAAAABJRU5ErkJggg==",
 "MobileGraphics/spr_controls_opacity/spr_controls_opacity_0.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGsAAAANCAYAAACuEpBLAAAA8ElEQVRYw+1XQQ7EIAhEs///8u6lJMQFxDpo23RuVsFhBLREL9LxPTDr58PO5MdSSkGRRPlDccyKdYVGVS5mA0QWoCH5IYRZGSuCO9FRWZEA5cZWkNacFMmz8/Y7yzOKGV5RjTwbTaPWT9UItou8TOyt18aW3dnMR1bMKC9vzquoiEYtupV1R6Dvod33GmP7YSGE4NYhqwktcLRSMw/2rw2inpmrUQQ4DpTvSFuTa7P0q/Mu9uOuCTaK4VeLdolqY81ee+m0GHl9evMI/54Okb17nC2NzP3oBRFhf+CzuD2iDT4NVlu/XBbtwtUqS2utP5JJIFWXxGHRAAAAAElFTkSuQmCC",
@@ -96,7 +98,7 @@ function mc_res_url(relPath) {
 
 // ── 基本设置 ──
 // 0 为关闭,1 为开启
-let mobile_f2        = 0;    // 重启键开关
+let mobile_f2        = 1;    // 重启键开关
 let mobile_heal      = 0;    // 回血键开关
 let mobile_cn        = 1;    // 键盘中文选项
 let mobile_2pad      = 0;    // 双键盘模式
@@ -108,6 +110,7 @@ let button_extra_4   = 0;    // 拓展按钮 4
 let scr_button       = 0;    // 关闭 scr 原生按键(可能有 bug)
 let GreenFlag_Start  = 0;    // 自动点击 scr 的绿旗
 let Android_System_Keyboard = 0;  // 打开安卓系统键盘按钮
+let mobile_change    = 1;    // 切换布局按钮开关(右上角常驻,点击=toggle_keyboard)
 
 let mobile_f2_key    = 113;  // 重启键键码
 let mobile_heal_key  = 72;   // 回血键键码
@@ -125,6 +128,23 @@ let button_extra_3_spr = 'spr_3_button';       // 拓展按钮 3 贴图
 let button_extra_4_spr = 'spr_4_button';       // 拓展按钮 4 贴图
 let button_c_spr = 'spr_c_button';             // 按键 C 贴图
 
+// ── 宏快捷配置──
+//宏使用示例macro_combo=[1,2,3]
+let mobile_f2_macro_enabled = 0;          // 重开键宏开关
+let mobile_f2_macro_combo = [];           // 重开键宏组合
+let mobile_heal_macro_enabled = 0;        // 回血键宏开关
+let mobile_heal_macro_combo = [];         // 回血键宏组合
+let button_c_macro_enabled = 0;           // 按键C宏开关
+let button_c_macro_combo = [];            // 按键C宏组合
+let button_extra_1_macro_enabled = 0;     // 扩展按钮 1 宏开关
+let button_extra_1_macro_combo = [];      // 拓展按钮 1 宏组合
+let button_extra_2_macro_enabled = 0;     // 扩展按钮 2 宏开关
+let button_extra_2_macro_combo = [];      // 拓展按钮 2 宏组合
+let button_extra_3_macro_enabled = 0;     // 拓展按钮 3 宏开关
+let button_extra_3_macro_combo = [];      // 拓展按钮 3 宏组合
+let button_extra_4_macro_enabled = 0;     // 拓展按钮 4 宏开关
+let button_extra_4_macro_combo = [];      // 拓展按钮 4 宏组合
+
 // ── 宏配置 ──
 const MACRO_KEYS = ['mobile_f2', 'mobile_heal', 'button_c', 'button_extra_1', 'button_extra_2', 'button_extra_3', 'button_extra_4'];
 const MACRO_KEY_LABELS_CN = {
@@ -137,12 +157,27 @@ const MACRO_KEY_LABELS_EN = {
 };
 let macro_configs = {};
 function init_macro_configs() {
+    const macro_defaults = {
+        mobile_f2: { enabled: mobile_f2_macro_enabled, combo: mobile_f2_macro_combo },
+        mobile_heal: { enabled: mobile_heal_macro_enabled, combo: mobile_heal_macro_combo },
+        button_c: { enabled: button_c_macro_enabled, combo: button_c_macro_combo },
+        button_extra_1: { enabled: button_extra_1_macro_enabled, combo: button_extra_1_macro_combo },
+        button_extra_2: { enabled: button_extra_2_macro_enabled, combo: button_extra_2_macro_combo },
+        button_extra_3: { enabled: button_extra_3_macro_enabled, combo: button_extra_3_macro_combo },
+        button_extra_4: { enabled: button_extra_4_macro_enabled, combo: button_extra_4_macro_combo }
+    };
+
     for (const key of MACRO_KEYS) {
+        const defaults = macro_defaults[key] || { enabled: 0, combo: [] };
+
         if (!macro_configs[key] || typeof macro_configs[key] !== 'object') {
-            macro_configs[key] = { enabled: 0, combo: [] };
+            macro_configs[key] = {
+                enabled: defaults.enabled ? 1 : 0,
+                combo: Array.isArray(defaults.combo) ? defaults.combo : []
+            };
         } else {
-            if (typeof macro_configs[key].enabled !== 'number') macro_configs[key].enabled = 0;
-            if (!Array.isArray(macro_configs[key].combo)) macro_configs[key].combo = [];
+            if (typeof macro_configs[key].enabled !== 'number') macro_configs[key].enabled = defaults.enabled ? 1 : 0;
+            if (!Array.isArray(macro_configs[key].combo)) macro_configs[key].combo = Array.isArray(defaults.combo) ? defaults.combo : [];
         }
     }
 }
@@ -247,6 +282,7 @@ function capture_initial_presets() {
     initial_presets.scr_button = scr_button;
     initial_presets.GreenFlag_Start = GreenFlag_Start;
     initial_presets.Android_System_Keyboard = Android_System_Keyboard;
+    initial_presets.mobile_change = mobile_change;
     initial_presets.mobile_f2_key = mobile_f2_key;
     initial_presets.mobile_heal_key = mobile_heal_key;
     initial_presets.button_extra_1_key = button_extra_1_key;
@@ -268,7 +304,7 @@ function save_global_settings() {
     const settings = {
         mobile_f2, mobile_heal, mobile_cn, mobile_2pad, mobile_2pad_swap,
         button_extra_1, button_extra_2, button_extra_3, button_extra_4,
-        scr_button, GreenFlag_Start, Android_System_Keyboard,
+        scr_button, GreenFlag_Start, Android_System_Keyboard, mobile_change,
         mobile_f2_key, mobile_heal_key,
         button_extra_1_key, button_extra_2_key, button_extra_3_key, button_extra_4_key,
         mobile_f2_spr, mobile_heal_spr,
@@ -294,6 +330,7 @@ function load_global_settings() {
             if (saved.scr_button !== undefined) scr_button = saved.scr_button;
             if (saved.GreenFlag_Start !== undefined) GreenFlag_Start = saved.GreenFlag_Start;
             if (saved.Android_System_Keyboard !== undefined) Android_System_Keyboard = saved.Android_System_Keyboard;
+            if (saved.mobile_change !== undefined) mobile_change = saved.mobile_change;
             if (saved.mobile_f2_key !== undefined) mobile_f2_key = saved.mobile_f2_key;
             if (saved.mobile_heal_key !== undefined) mobile_heal_key = saved.mobile_heal_key;
             if (saved.button_extra_1_key !== undefined) button_extra_1_key = saved.button_extra_1_key;
@@ -325,6 +362,7 @@ function reset_global_defaults() {
     scr_button = initial_presets.scr_button;
     GreenFlag_Start = initial_presets.GreenFlag_Start;
     Android_System_Keyboard = initial_presets.Android_System_Keyboard;
+    mobile_change = initial_presets.mobile_change;
     mobile_f2_key = initial_presets.mobile_f2_key;
     mobile_heal_key = initial_presets.mobile_heal_key;
     button_extra_1_key = initial_presets.button_extra_1_key;
@@ -382,6 +420,55 @@ const SETT_W=38,SETT_H=50,SETT_SCALE=1;
 const LONG_PRESS_DELAY=500;
 const EXTRA_RADIUS_FACTOR=20/3.5;
 const WORLD_W=640,WORLD_H=480;
+
+// ── 切换键盘布局按钮(右上角常驻) ──
+const CHANGE_SCALE = 0.16;                       // 精灵 312x388 -> 约 50x62
+const CHANGE_DEF_W = 312, CHANGE_DEF_H = 388;    // 图片未加载时的兜底尺寸
+let _changeBtnPressUntil = 0;                    // 按下帧显示截止时间
+let _changeBtnLastHit = 0;                       // 去抖
+let _changeBtnMouseGuardUntil = 0;               // 触摸后屏蔽合成鼠标事件
+const CHANGE_MARGIN_X = -30;    // 距右边缘的偏移(负值=往右超出)
+const CHANGE_MARGIN_Y = 4;    // 距上边缘的偏移(负值=往上超出)
+
+function change_btn_rect() {
+    const img = change_n_img;
+    const w = ((img && img.naturalWidth) || CHANGE_DEF_W) * CHANGE_SCALE;
+    const h = ((img && img.naturalHeight) || CHANGE_DEF_H) * CHANGE_SCALE;
+    return { x: WORLD_W - w - CHANGE_MARGIN_X, y: CHANGE_MARGIN_Y, w: w, h: h };
+}
+function change_button_hit(wx, wy) {
+    if (!mobile_change || deep_settings_open) return false;
+    const r = change_btn_rect();
+    return wx >= r.x && wx <= r.x + r.w && wy >= r.y && wy <= r.y + r.h;
+}
+function try_change_button(wx, wy, fromTouch) {
+    if (!change_button_hit(wx, wy)) return false;
+    const now = (typeof performance !== 'undefined' ? performance.now() : Date.now());
+    if (now - _changeBtnLastHit < 250) return true;   // 同一位置的重复事件只算一次
+    _changeBtnLastHit = now;
+    _changeBtnPressUntil = now + 150;
+    // 只有触摸才需要屏蔽浏览器随后补发的合成鼠标事件
+    if (fromTouch) _changeBtnMouseGuardUntil = now + 700;
+    toggle_keyboard();
+    return true;
+}
+function change_button_alpha() {
+    // 与当前布局的按键保持同一透明度:简易键盘固定 0.5,摇杆/方向键跟随设置面板的透明度
+    if (ui_state === 2 && instances.obj_mobilekey) return instances.obj_mobilekey.alpha;
+    return (typeof controls_opacity === 'number' ? controls_opacity : 0.5);
+}
+function draw_change_button() {
+    if (!mobile_change || deep_settings_open) return;
+    const now = (typeof performance !== 'undefined' ? performance.now() : Date.now());
+    const img = now < _changeBtnPressUntil ? change_p_img : change_n_img;
+    if (!img || !img.complete || !img.naturalWidth) return;
+    const r = change_btn_rect();
+    const w = img.naturalWidth * CHANGE_SCALE;
+    const h = img.naturalHeight * CHANGE_SCALE;
+    draw_set_alpha(1);
+    // 底边对齐：按下帧更矮,看起来像真的被按下去
+    draw_sprite_ext(img, 0, r.x + (r.w - w) / 2, r.y + r.h - h, CHANGE_SCALE, CHANGE_SCALE, 0, c_white, change_button_alpha());
+}
 const dpr=devicePixelRatio||1;
 const AKB_W=38,AKB_H=48;
 
@@ -688,18 +775,21 @@ let runtime_frozen = false;
 let _orig_step = null;
 let _hijacked_by_mk = false;
 let _cachedVM = null;
+let _vmFullScanDone = false;
 
 function getVM() {
     if (_cachedVM) return _cachedVM;
-    if (window.vm) { _cachedVM = window.vm; return _cachedVM; }
-    if (window.scaffolding?.vm) { _cachedVM = window.scaffolding.vm; return _cachedVM; }
-    if (window.scratchVM) { _cachedVM = window.scratchVM; return _cachedVM; }
-    if (window.ScratchVM) { _cachedVM = window.ScratchVM; return _cachedVM; }
+    if (window.vm) return (_cachedVM = window.vm);
+    if (window.scaffolding?.vm) return (_cachedVM = window.scaffolding.vm);
+    if (window.scratchVM) return (_cachedVM = window.scratchVM);
+    if (window.ScratchVM) return (_cachedVM = window.ScratchVM);
+    if (_vmFullScanDone) return null;
+    _vmFullScanDone = true;
     for (const key in window) {
         try {
             const obj = window[key];
-            if (obj && typeof obj === 'object' && typeof obj.greenFlag === 'function' && obj.runtime) { _cachedVM = obj; return _cachedVM; }
-            if (obj?.vm && typeof obj.vm.greenFlag === 'function') { _cachedVM = obj.vm; return _cachedVM; }
+            if (obj && typeof obj === 'object' && typeof obj.greenFlag === 'function' && obj.runtime) return (_cachedVM = obj);
+            if (obj?.vm && typeof obj.vm.greenFlag === 'function') return (_cachedVM = obj.vm);
         } catch(e) {}
     }
     const sc = find_scratch_canvas();
@@ -708,17 +798,22 @@ function getVM() {
         if (reactKey) {
             let fiber = sc[reactKey];
             for (let i = 0; i < 50 && fiber; i++) {
-                if (fiber.memoizedProps?.vm) { _cachedVM = fiber.memoizedProps.vm; return _cachedVM; }
-                if (fiber.return?.memoizedProps?.vm) { _cachedVM = fiber.return.memoizedProps.vm; return _cachedVM; }
-                if (fiber.stateNode?.props?.vm) { _cachedVM = fiber.stateNode.props.vm; return _cachedVM; }
+                if (fiber.memoizedProps?.vm) return (_cachedVM = fiber.memoizedProps.vm);
+                if (fiber.return?.memoizedProps?.vm) return (_cachedVM = fiber.return.memoizedProps.vm);
+                if (fiber.stateNode?.props?.vm) return (_cachedVM = fiber.stateNode.props.vm);
                 fiber = fiber.return;
             }
         }
-        if (sc.vm) { _cachedVM = sc.vm; return _cachedVM; }
-        if (sc.scratchVM) { _cachedVM = sc.scratchVM; return _cachedVM; }
+        if (sc.vm) return (_cachedVM = sc.vm);
+        if (sc.scratchVM) return (_cachedVM = sc.scratchVM);
     }
     return null;
 }
+
+let _vmScanTimer = setInterval(() => {
+    _vmFullScanDone = false;
+    if (getVM()) clearInterval(_vmScanTimer);
+}, 5000);
 
 function freeze_runtime() {
     if (runtime_frozen) return;
@@ -752,8 +847,57 @@ function unfreeze_runtime() {
     }
 }
 function handle_visibility() { document.hidden ? freeze_runtime() : unfreeze_runtime(); }
-
+function restart_project() {
+    const vm = getVM();
+    if (vm) {
+        try {
+            if (typeof vm.greenFlag === 'function') {
+                if (typeof vm.start === 'function') vm.start();
+                vm.greenFlag();
+                if (runtime_frozen) unfreeze_runtime();
+                return;
+            }
+            if (vm.runtime && typeof vm.runtime.greenFlag === 'function') {
+                if (typeof vm.runtime.start === 'function') vm.runtime.start();
+                vm.runtime.greenFlag();
+                if (runtime_frozen) unfreeze_runtime();
+                return;
+            }
+            if (typeof vm.stopAll === 'function') vm.stopAll();
+            if (typeof vm.start === 'function') vm.start();
+            if (typeof vm.greenFlag === 'function') {
+                vm.greenFlag();
+                if (runtime_frozen) unfreeze_runtime();
+                return;
+            }
+            if (vm.runtime) {
+                if (typeof vm.runtime.stopAll === 'function') vm.runtime.stopAll();
+                if (typeof vm.runtime.start === 'function') vm.runtime.start();
+                if (typeof vm.runtime.greenFlag === 'function') {
+                    vm.runtime.greenFlag();
+                    if (runtime_frozen) unfreeze_runtime();
+                    return;
+                }
+            }
+        } catch(e) {}
+    }
+    const scaffolding = window.scaffolding;
+    if (scaffolding && typeof scaffolding.greenFlag === 'function') {
+        try { scaffolding.stopAll(); } catch(e) {}
+        try { scaffolding.greenFlag(); } catch(e) {}
+        if (runtime_frozen) unfreeze_runtime();
+        return;
+    }
+    const greenFlagBtn = document.querySelector('.green-flag, [class*="green-flag"]');
+    if (greenFlagBtn) { try { greenFlagBtn.click(); } catch(e) {} return; }
+    const stage = document.querySelector('.stage-wrapper, .stage_stage-wrapper');
+    if (stage) {
+        try { stage.dispatchEvent(new MouseEvent('click', { bubbles: true })); } catch(e) {}
+    }
+}
+let _cachedScratchCanvas = null;
 function find_scratch_canvas() {
+    if (_cachedScratchCanvas && _cachedScratchCanvas.isConnected) return _cachedScratchCanvas;
     let sc = document.querySelector('canvas.sc-canvas, canvas.sc-stage, canvas#scratch-stage, canvas#stage, canvas.stage, canvas[class*="stage"]');
     if (!sc) {
         const allCanvas = document.querySelectorAll('canvas');
@@ -761,6 +905,7 @@ function find_scratch_canvas() {
             if (c.id !== 'virt-ctrl' && c.id !== 'gml-gui') { sc = c; break; }
         }
     }
+    _cachedScratchCanvas = sc || null;
     return sc;
 }
 function is_touch_on_controls(clientX, clientY) {
@@ -792,8 +937,8 @@ let loaded=0, total=0;
 let keyboard_ready = false;
 let system_ready = false;
 function img_loaded() {
-    if (++loaded === total) {
-        keyboard_ready = true;
+    loaded++;
+    if (loaded === total) {
         requestAnimationFrame(draw);
     }
 }
@@ -816,6 +961,7 @@ const btn_z_n=load_sprite('spr_z_button',0), btn_z_p=load_sprite('spr_z_button',
 const btn_x_n=load_sprite('spr_x_button',0), btn_x_p=load_sprite('spr_x_button',1);
 const btn_c_n=load_sprite('spr_c_button',0), btn_c_p=load_sprite('spr_c_button',1);
 const settings_n_img=load_sprite('spr_settings_mobile',0), settings_p_img=load_sprite('spr_settings_mobile',1);
+const change_n_img=load_sprite('spr_change_button',0), change_p_img=load_sprite('spr_change_button',1);
 const arrow_l_img=load_sprite('spr_arrow_leftright_mobile',0), arrow_r_img=load_sprite('spr_arrow_leftright_mobile',1);
 const dir_up_n=load_sprite('spr_button_up',0), dir_up_p=load_sprite('spr_button_up',1);
 const dir_left_n=load_sprite('spr_button_left',0), dir_left_p=load_sprite('spr_button_left',1);
@@ -838,6 +984,13 @@ load_sprite('spr_5_button',0); load_sprite('spr_5_button',1);
 load_sprite('spr_6_button',0); load_sprite('spr_6_button',1);
 load_sprite('spr_space_button',0); load_sprite('spr_space_button',1);
 load_sprite('spr_joybase',2); load_sprite('spr_joystick',2); load_sprite('spr_joystick',3);
+load_sprite('spr_button_scale', 0);      load_sprite('spr_button_scale', 1);
+load_sprite('spr_analog_scale', 0);      load_sprite('spr_analog_scale', 1);
+load_sprite('spr_analog_type', 0);       load_sprite('spr_analog_type', 1);
+load_sprite('spr_analog_type', 3);       load_sprite('spr_analog_type', 4);
+load_sprite('spr_controls_opacity', 0);  load_sprite('spr_controls_opacity', 1);
+load_sprite('spr_controls_config', 0);   load_sprite('spr_controls_config', 1);
+load_sprite('spr_reset_config', 0);      load_sprite('spr_reset_config', 1);
 
 function get_panel_img_obj(baseName) { return load_sprite(baseName, mobile_cn); }
 function get_joy_base() { return joystick_type===0?joy_base0:joy_base1; }
@@ -871,7 +1024,7 @@ function ensure_canvas_alive() {
         canvas.style.width = w + 'px';
         canvas.style.height = h + 'px';
     }
-    if (document.body.lastElementChild !== canvas) {
+    if (!canvas.isConnected) {
         document.body.appendChild(canvas);
     }
 }
@@ -888,9 +1041,6 @@ function update_area() {
     keyboard_area = { x: left, y: top, w: dw, h: dh, scale: fit };
     stage_ready = true;
     ensure_canvas_alive();
-    canvas.width = w * dpr; canvas.height = h * dpr;
-    canvas.style.width = w + 'px';
-    canvas.style.height = h + 'px';
     return true;
 }
 function world_xy(cx, cy) {
@@ -1134,7 +1284,7 @@ function _applyDeepSetting(val){
         return;
     }
 
-    if(target === 'mobile_f2' || target === 'mobile_heal' || target === 'mobile_2pad' || target === 'button_extra_1' || target === 'button_extra_2' || target === 'button_extra_3' || target === 'button_extra_4' || target === 'scr_button' || target === 'GreenFlag_Start' || target === 'Android_System_Keyboard' || target === 'mobile_cn'){
+    if(target === 'mobile_change' || target === 'mobile_f2' || target === 'mobile_heal' || target === 'mobile_2pad' || target === 'button_extra_1' || target === 'button_extra_2' || target === 'button_extra_3' || target === 'button_extra_4' || target === 'scr_button' || target === 'GreenFlag_Start' || target === 'Android_System_Keyboard' || target === 'mobile_cn'){
         let v = (val === '1' || val === 'true' || val === 'on') ? 1 : 0;
         eval(`${target}=${v}`);
         save_global_settings();
@@ -1759,7 +1909,7 @@ function drawDeepSettingsPanel(self) {
     const separatorX = 170;
     const centerX = separatorX / 2;
     const menuTitle = mobile_cn ? '安卓移植设置' : 'Mobile Setting';
-    const versionText = 'V1.0.2';
+    const versionText = 'V1.2.3';
     const menuItems = [
         { label: mobile_cn ? '脚本设置' : 'Setting', key: 'script_settings' },
         { label: mobile_cn ? '按键模式' : 'Key Modes', key: 'key_modes' },
@@ -1844,6 +1994,7 @@ function drawDeepSettingsPanel(self) {
     if (deep_sub_menu === 'script_settings') {
         const items = [
             { label: mobile_cn ? '语言' : 'Language', var: 'mobile_cn', type: 'toggle' },
+            { label: mobile_cn ? '切换布局键' : 'Change Layout', var: 'mobile_change', type: 'toggle' },
             { label: mobile_cn ? '双键盘' : 'Dual Pad', var: 'mobile_2pad', type: 'toggle' },
             { label: mobile_cn ? '重开键' : 'Restart Button', var: 'mobile_f2', type: 'toggle', btnSettings: 'mobile_f2' },
             { label: mobile_cn ? '回血键' : 'Heal Button', var: 'mobile_heal', type: 'toggle', btnSettings: 'mobile_heal' },
@@ -1911,7 +2062,7 @@ function drawDeepSettingsPanel(self) {
                     if (typeof val === 'number') {
                         if (item.var === 'mobile_cn') {
                             display = mobile_cn ? (val ? '中文' : '英文') : (val ? 'Chinese' : 'English');
-                        } else if (item.var === 'mobile_2pad' || item.var === 'mobile_f2' || item.var === 'mobile_heal' ||
+                        } else if (item.var === 'mobile_change' || item.var === 'mobile_2pad' || item.var === 'mobile_f2' || item.var === 'mobile_heal' ||
                             item.var === 'button_extra_1' || item.var === 'button_extra_2' ||
                             item.var === 'button_extra_3' || item.var === 'button_extra_4' ||
                             item.var === 'scr_button' || item.var === 'GreenFlag_Start' || item.var === 'Android_System_Keyboard') {
@@ -2255,8 +2406,6 @@ function drawKeyPickerPanel(self) {
         const comboStr = deep_macro_editing_combo.length > 0 ? deep_macro_editing_combo.join('+') : (mobile_cn ? '空' : 'Empty');
         ctx.font = `bold 14px ${fontFamily}`;
         ctx.fillText(comboStr, WORLD_W/2, 42);
-
-        // 退格按钮
         const backspaceLabel = mobile_cn ? '退格' : 'Backspace';
         const bsX = 80, bsY = 42;
         const bsW = ctx.measureText(backspaceLabel).width + 20;
@@ -2274,8 +2423,6 @@ function drawKeyPickerPanel(self) {
         }
         ctx.fillStyle = bsTouched ? gms_col(c_yellow) : gms_col(c_white);
         ctx.fillText(backspaceLabel, bsX, bsY);
-
-        // 确定按钮
         const confirmLabel = mobile_cn ? '确定' : 'Confirm';
         const cfX = WORLD_W - 80, cfY = 42;
         const cfW = ctx.measureText(confirmLabel).width + 20;
@@ -2295,6 +2442,7 @@ function drawKeyPickerPanel(self) {
                     deep_macro_editing_combo = [];
                     if (deep_return_sub_menu) deep_sub_menu = deep_return_sub_menu;
                     audio_play_sound('snd_coin_mobile');
+                    ctx.restore();
                     return;
                 }
             }
@@ -2302,8 +2450,6 @@ function drawKeyPickerPanel(self) {
         ctx.fillStyle = cfTouched ? gms_col(c_yellow) : gms_col(c_white);
         ctx.fillText(confirmLabel, cfX, cfY);
     }
-
-    // 返回按钮
     const backLabel = mobile_cn ? '返回' : 'Back';
     const backY = WORLD_H - 20;
     const backBtnW = 100, backBtnH = 24;
@@ -2329,6 +2475,7 @@ function drawKeyPickerPanel(self) {
                 deep_macro_editing_combo = [];
                 if (deep_return_sub_menu) deep_sub_menu = deep_return_sub_menu;
                 audio_play_sound('snd_menu_confirm_mobile');
+                ctx.restore();
                 return;
             }
         }
@@ -2377,8 +2524,6 @@ function drawKeyPickerPanel(self) {
         const codeX = WORLD_W - 80;
         const nameWidth = ctx.measureText(label).width;
         const codeWidth = ctx.measureText(codeStr).width;
-
-        // 检测是否有手指在当前条目区域内（触摸高亮）
         let hovered = false;
         for (const pid in _pointerDown) {
             if (!_pointerDown[pid]) continue;
@@ -2392,8 +2537,6 @@ function drawKeyPickerPanel(self) {
                 break;
             }
         }
-
-        // 设置颜色：触摸时黄色，否则白色（不再根据是否选中显示高亮）
         ctx.fillStyle = hovered ? gms_col(c_yellow) : gms_col(c_white);
 
         ctx.textAlign = 'left';
@@ -2401,8 +2544,6 @@ function drawKeyPickerPanel(self) {
         ctx.textAlign = 'right';
         ctx.fillText(codeStr, codeX, y);
         ctx.textAlign = 'left';
-
-        // 处理点击
         if (!deep_is_dragging) {
             for (const pid in _pointerDown) {
                 if (!_pointerDown[pid]) continue;
@@ -2413,7 +2554,6 @@ function drawKeyPickerPanel(self) {
                                      p.wy >= y - itemHeight/2 && p.wy <= y + itemHeight/2);
                 if ((touchOnName || touchOnCode) && p.justPressed) {
                     if (isMacroMode) {
-                        // 宏模式：直接追加，允许重复
                         deep_macro_editing_combo.push(item.code);
                         audio_play_sound('snd_coin_mobile');
                     } else {
@@ -2431,6 +2571,7 @@ function drawKeyPickerPanel(self) {
                         deep_key_picker_field = null;
                         deep_key_picker_selected = null;
                         if (deep_return_sub_menu) deep_sub_menu = deep_return_sub_menu;
+                        ctx.restore();
                         return;
                     }
                 }
@@ -3405,11 +3546,13 @@ document.addEventListener('keydown', e => {
             e.preventDefault();
             toggle_keyboard();
         }
-       
+        else if (mobile_f2 && (e.key === 'F2' || e.keyCode === 113)) {
+            e.preventDefault();
+            restart_project();
+        }
     }
 });
 
-// Cordova 将 Android 返回键派发为 backbutton，而不是浏览器 keydown。
 document.addEventListener('backbutton', e => {
     if (e && typeof e.preventDefault === 'function') e.preventDefault();
     if (system_kb_active) {
@@ -3420,17 +3563,18 @@ document.addEventListener('backbutton', e => {
 }, false);
 
 function on_touch_start(e) {
-    if (ui_state === 1) return;
     ensure_canvas_alive();
     let handledAny = false;
     for (const t of e.changedTouches) {
+        let wx, wy;
+        try { const p = world_xy(t.clientX, t.clientY); wx = p.x; wy = p.y; } catch(err) { continue; }
+        // 切换布局按钮在所有布局(含 ui_state===1)下都能点
+        if (try_change_button(wx, wy, true)) continue;
+        if (ui_state === 1) continue;
         if (is_touch_on_controls(t.clientX, t.clientY)) {
-            try {
-                const {x, y} = world_xy(t.clientX, t.clientY);
-                _pointerDown[t.identifier] = true;
-                _pointers[t.identifier] = {wx:x, wy:y, justPressed:true};
-                handledAny = true;
-            } catch(err) {}
+            _pointerDown[t.identifier] = true;
+            _pointers[t.identifier] = {wx, wy, justPressed:true};
+            handledAny = true;
         }
     }
     if (handledAny) _updatePointerSlots();
@@ -3482,8 +3626,16 @@ function on_touch_cancel(e) { on_touch_end(e); }
 
 const MOUSE_ID = 'mouse';
 function on_mouse_down(e) {
-    if (ui_state === 1 || e.button !== 0) return;
+    if (e.button !== 0) return;
+    // 屏蔽触摸后浏览器补发的合成鼠标事件,避免连点两次按钮
+    if (e.sourceCapabilities && e.sourceCapabilities.firesTouchEvents) return;
+    if ((typeof performance !== 'undefined' ? performance.now() : Date.now()) < _changeBtnMouseGuardUntil) return;
     ensure_canvas_alive();
+    try {
+        const {x, y} = world_xy(e.clientX, e.clientY);
+        if (try_change_button(x, y, false)) return;
+    } catch(err) {}
+    if (ui_state === 1) return;
     if (!is_touch_on_controls(e.clientX, e.clientY)) return;
     try { const {x, y} = world_xy(e.clientX, e.clientY); _pointerDown[MOUSE_ID] = true; _pointers[MOUSE_ID] = {wx: x, wy: y, justPressed: true}; _updatePointerSlots(); } catch(err) {}
 }
@@ -3541,7 +3693,8 @@ function draw() {
     ensure_canvas_alive();
     if (!ctx || !keyboard_area.scale || !keyboard_ready) return;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    if (ui_state === 1) return;
+    // 关闭布局下也要能画出右上角的切换按钮
+    if (ui_state === 1 && !mobile_change) return;
     ctx.save();
     ctx.translate(keyboard_area.x * dpr, keyboard_area.y * dpr);
     ctx.scale(keyboard_area.scale * dpr, keyboard_area.scale * dpr);
@@ -3549,6 +3702,7 @@ function draw() {
     if (ui_state === 2 && instances.obj_mobilekey) obj_mobilekey_Draw_75(instances.obj_mobilekey);
     else if (ui_state === 3 && instances.obj_mobilecontrols) obj_mobilecontrols_Draw_75(instances.obj_mobilecontrols);
     else if (ui_state === 4 && instances.obj_mobilecontrols_button) obj_mobilecontrols_button_Draw_75(instances.obj_mobilecontrols_button);
+    draw_change_button();
     ctx.restore();
 }
 
@@ -3558,6 +3712,7 @@ function init() {
     load_macro_configs();
     load_cfg_all();
     if (mobile_2pad) init_dual_config();
+    keyboard_ready = true;
     ensure_canvas_alive();
     window.addEventListener('resize', () => { update_area(); draw(); });
     document.addEventListener('visibilitychange', handle_visibility);
@@ -3569,21 +3724,25 @@ function init() {
     setInterval(scheduleCanvasCheck, 2000);
     let initAttempts = 0;
     const maxAttempts = 50;
+    let _loopStarted = false;
+
+    function _startLoopOnce() {
+        if (_loopStarted) return;
+        _loopStarted = true;
+        system_ready = true;
+        if (ui_state === 2) instance_create_depth(0,0,0,'obj_mobilekey');
+        else if (ui_state === 3) { instance_create_depth(0,0,0,'obj_mobilecontrols'); load_vars_from_cfg(); }
+        else if (ui_state === 4) { instance_create_depth(0,0,0,'obj_mobilecontrols_button'); load_vars_from_cfg(); }
+        game_loop();
+    }
+
     function tryInitKeyboard() {
         const vm = getVM();
         initAttempts++;
-        if (vm && vm.runtime) {
-            system_ready = true;
-            if (ui_state === 2) instance_create_depth(0,0,0,'obj_mobilekey');
-            else if (ui_state === 3) { instance_create_depth(0,0,0,'obj_mobilecontrols'); load_vars_from_cfg(); }
-            else if (ui_state === 4) { instance_create_depth(0,0,0,'obj_mobilecontrols_button'); load_vars_from_cfg(); }
-            game_loop();
-        } else if (initAttempts < maxAttempts) {
+        _startLoopOnce();
+        if (vm && vm.runtime) return;
+        if (initAttempts < maxAttempts) {
             setTimeout(tryInitKeyboard, 100);
-        } else {
-            system_ready = true;
-            if (ui_state !== 1) { ui_state = 2; instance_create_depth(0,0,0,'obj_mobilekey'); }
-            game_loop();
         }
     }
     tryInitKeyboard();
